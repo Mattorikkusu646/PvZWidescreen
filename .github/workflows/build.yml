@@ -1,6 +1,8 @@
-
 name: build
-on: workflow_dispatch
+
+on:
+  push:
+  workflow_dispatch:
 
 jobs:
   build:
@@ -24,3 +26,4 @@ jobs:
             target/i686-pc-windows-msvc/release/*.dll
             target/i686-pc-windows-msvc/release/*.exe
             resources/**
+            
